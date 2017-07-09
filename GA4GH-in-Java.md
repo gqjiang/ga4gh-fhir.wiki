@@ -1,3 +1,16 @@
+
+## Maven
+
+```xml
+<!-- https://mvnrepository.com/artifact/io.protostuff/protostuff-parser -->
+<dependency>
+    <groupId>io.protostuff</groupId>
+    <artifactId>protostuff-parser</artifactId>
+    <version>2.1.15</version>
+</dependency>
+
+```
+
 ## Useful Links
 
 * https://github.com/protostuff/protostuff-compiler
